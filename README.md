@@ -1,4 +1,4 @@
-# 🌍 Translator — FR → EN
+# 🌍 Translator With AI — FR → EN 
 
 This project is part of my **developer portfolio**.  
 It's a **translation microservice** that automatically **translates my articles from French to English**, making my content accessible to an international audience.
@@ -33,8 +33,19 @@ It's integrated into my portfolio to provide a bilingual version of my articles.
 
 ---
 
+## 🧪 Test with API
+
+Once the service is running, you can test the translation API using `curl`:
+```bash
+curl -X POST http://localhost:7070/translate \
+  -H "Content-Type: application/json" \
+  -d '{"text": "Bonjour, ceci est un test de traduction automatique."}'
+```
+
 ## 🧠 Tech Stack
 
-- **Node.js / Express** — Translation REST API
+- **Python 3.11** — Backend runtime
+- **Flask** — REST API framework
+- **Transformers (Hugging Face)** — Translation models
+- **PyTorch** — Machine learning framework
 - **Docker** — Containerization for easy deployment
-- **(Optional) OpenAI / DeepL API** — Translation provider
